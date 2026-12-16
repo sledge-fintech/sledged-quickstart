@@ -1,4 +1,4 @@
 services:
   relayer:
-    image: ghcr.io/fcggamou/sledged-relayer:latest
+    image: ghcr.io/sledge-fintech/sledged-relayer:latest
     ports: ["8080:8080"]
